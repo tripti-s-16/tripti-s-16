@@ -4,7 +4,7 @@ B.Tech CSE @ NIT Srinagar | Exploring Databases, Information Systems & Data Anal
 
 ### 🔭 What I'm doing now
 - 🏆 LeetCode Daily Streak in C++ - Arrays, Prefix Sum, HashMap
-- 🗄️ Building DBMS Mini Project - NIT Srinagar
+- 🗄️ Working on building projects on database and Analysing data 
 - 🐍 FastAPI + SQLite CRUD APIs
 
 ### 🛠️ Tech Stack
