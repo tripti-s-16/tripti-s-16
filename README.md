@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm Tripti 👋
 
-<!--
-**tripti-s-16/tripti-s-16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE @ NIT Srinagar | Exploring Databases, Information Systems & Data Analysis
 
-Here are some ideas to get you started:
+### 🔭 What I'm doing now
+- 🏆 LeetCode Daily Streak in C++ - Arrays, Prefix Sum, HashMap
+- 🗄️ Building DBMS Mini Project - NIT Srinagar
+- 🐍 FastAPI + SQLite CRUD APIs
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+C++ | Python | SQL | FastAPI | SQLite | HTML | Git
+
+### 📫 Connect
+- GitHub: tripti-s-16
+- LeetCode: Daily Streak in progress
